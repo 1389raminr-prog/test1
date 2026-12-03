@@ -1,0 +1,12 @@
+@media(main-width:600px){
+    .top_navbar{
+    box-shadow: 0 0 50px gray !important;
+}
+}
+section a{
+    transition: all ease 200ms;
+}
+
+section a:hover{
+    transform: scale(1.11);
+}
